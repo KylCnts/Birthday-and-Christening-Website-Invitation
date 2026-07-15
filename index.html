@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday & Christening Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+
+<!--
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-butterfly">🦋</div>
+
+        <h2>Cristella Jae</h2>
+
+        <p>Loading Invitation...</p>
+
+    </div>
+
+</div>
+-->
+
+<!-- ================= FLOATING BUTTERFLIES ================= -->
+
+<div class="butterfly-container">
+
+    <div class="butterfly butterfly1"></div>
+    <div class="butterfly butterfly2"></div>
+    <div class="butterfly butterfly3"></div>
+    <div class="butterfly butterfly4"></div>
+    <div class="butterfly butterfly5"></div>
+    <div class="butterfly butterfly6"></div>
+    <div class="butterfly butterfly7"></div>
+    <div class="butterfly butterfly8"></div>
+
+</div>
+
+<div class="sparkles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<!-- ================= DECORATIONS ================= -->
+
+<div class="flowers">
+
+    <div class="flower flower1">🌸</div>
+    <div class="flower flower2">🌷</div>
+    <div class="flower flower3">🌺</div>
+    <div class="flower flower4">🌼</div>
+    <div class="flower flower5">🌸</div>
+    <div class="flower flower6">🌷</div>
+
+</div>
+
+<div class="petals">
+
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+    <span>🌸</span>
+
+</div>
+
+<!-- Floating Butterflies -->
+<div class="butterflies">
+
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+    <span class="butterfly">🦋</span>
+
+</div>
+
+<!-- ================= HERO ================= -->
+
+<header class="hero">
+
+    <div class="overlay">
+
+        <h3>You're Invited To</h3>
+
+        <h1>Birthday & Christening of</h1>
+
+        <h2>Cristella Jae</h2>
+
+        <p>
+            Join us as we celebrate
+            <strong>our little butterfly's 1st Birthday</strong>
+            and receive the
+            <strong>Sacrament of Baptism.</strong>
+        </p>
+
+        <a href="#details" class="btn">
+            View Invitation
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ================= COUNTDOWN ================= -->
+
+<section class="countdown animate-section">
+
+    <h2>Countdown to Our Celebration</h2>
+
+    <div id="timer">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <p>Days</p>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <p>Hours</p>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <p>Minutes</p>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <p>Seconds</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EVENT DETAILS ================= -->
+
+<section id="details" class="details">
+
+    <h2>Our Special Day</h2>
+
+    <div class="event-wrapper">
+
+        <!-- Birthday -->
+        <div class="event-card">
+
+            <div class="event-icon">
+                🎂
+            </div>
+
+            <h3>Birthday Celebration</h3>
+
+            <h4>July 18, 2026</h4>
+
+            <p>🕗 8:00 AM</p>
+
+            <p>
+                📍 Balingbingan Looban<br>
+                Poblacion 6, Sariaya, Quezon
+            </p>
+
+        </div>
+
+        <!-- Butterfly -->
+
+        <div class="center-animation">
+
+            <div class="glow-circle"></div>
+
+            <div class="big-butterfly">
+                🦋
+            </div>
+
+        </div>
+
+        <!-- Christening -->
+
+        <div class="event-card">
+
+            <div class="event-icon">
+                ⛪
+            </div>
+
+            <h3>Christening Ceremony</h3>
+
+            <h4>July 18, 2026</h4>
+
+            <p>🕗 8:00 AM</p>
+
+            <p>
+                📍 St. Francis of Assisi Parish Church
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MILESTONE GALLERY ================= -->
+
+<section class="gallery animate-section">
+
+    <h2>🦋 Jae Jae's First Year Journey 🦋</h2>
+
+    <div class="milestone-grid">
+
+        <!-- Month 1 -->
+        <div class="month-card" onclick="openGallery('month1')">
+            <img src="images/month1/cover.jpg" alt="1st Month">
+            <h3>1st Month</h3>
+        </div>
+
+        <!-- Month 2 -->
+        <div class="month-card" onclick="openGallery('month2')">
+            <img src="images/month2/cover.jpg" alt="2nd Month">
+            <h3>2nd Month</h3>
+        </div>
+
+        <!-- Month 3 -->
+        <div class="month-card" onclick="openGallery('month3')">
+            <img src="images/month3/cover.jpg" alt="3rd Month">
+            <h3>3rd Month</h3>
+        </div>
+
+        <!-- Month 4 -->
+        <div class="month-card" onclick="openGallery('month4')">
+            <img src="images/month4/cover.jpg" alt="4th Month">
+            <h3>4th Month</h3>
+        </div>
+
+        <!-- Month 5 -->
+        <div class="month-card" onclick="openGallery('month5')">
+            <img src="images/month5/cover.jpg" alt="5th Month">
+            <h3>5th Month</h3>
+        </div>
+
+        <!-- Month 6 -->
+        <div class="month-card" onclick="openGallery('month6')">
+            <img src="images/month6/cover.jpg" alt="6th Month">
+            <h3>6th Month</h3>
+        </div>
+
+        <!-- Month 7 -->
+        <div class="month-card" onclick="openGallery('month7')">
+            <img src="images/month7/cover.jpg" alt="7th Month">
+            <h3>7th Month</h3>
+        </div>
+
+        <!-- Month 8 -->
+        <div class="month-card" onclick="openGallery('month8')">
+            <img src="images/month8/cover.jpg" alt="8th Month">
+            <h3>8th Month</h3>
+        </div>
+
+        <!-- Month 9 -->
+        <div class="month-card" onclick="openGallery('month9')">
+            <img src="images/month9/cover.jpg" alt="9th Month">
+            <h3>9th Month</h3>
+        </div>
+
+        <!-- Month 10 -->
+        <div class="month-card" onclick="openGallery('month10')">
+            <img src="images/month10/cover.jpg" alt="10th Month">
+            <h3>10th Month</h3>
+        </div>
+
+        <!-- Month 11 -->
+        <div class="month-card" onclick="openGallery('month11')">
+            <img src="images/month11/cover.jpg" alt="11th Month">
+            <h3>11th Month</h3>
+        </div>
+
+        <!-- Month 12 -->
+        <div class="month-card" onclick="openGallery('month12')">
+            <img src="images/month12/cover.jpg" alt="12th Month">
+            <h3>12th Month</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= IMAGE LIGHTBOX ================= -->
+
+<div id="lightbox" class="lightbox">
+
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+
+    <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+
+    <img id="lightboxImage">
+
+    <span class="next" onclick="changeImage(1)">&#10095;</span>
+
+</div>
+
+<!-- ================= POPUP GALLERY ================= -->
+
+<div id="galleryModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeGallery()">&times;</span>
+
+        <h2 id="galleryTitle"></h2>
+
+        <div id="galleryContent" class="gallery-content">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= MUSIC ================= -->
+
+<section class="music animate-section">
+
+    <h2>Play Jae Jae's Favorite Song</h2>
+
+    <button id="musicBtn">
+
+        ▶ Play Music
+
+    </button>
+
+    <audio id="bgMusic" loop>
+
+        <source src="music/bg_music.mp3" type="audio/mpeg">
+
+    </audio>
+
+</section>
+
+<!-- ================= LOCATION ================= -->
+
+<section class="location animate-section">
+
+    <h2>Venue Location</h2>
+
+    <p>Tap the map for directions.</p>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d855.8184715263761!2d121.5264115479828!3d13.95980274415931!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sph!4v1783869782792!5m2!1sen!2sph" 
+        
+        width="600" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="strict-origin-when-cross-origin">
+    
+    </iframe>ss
+
+</section>
+
+<!-- ================= SHARE ================= -->
+
+<section class="share animate-section">
+
+    <h2>Share This Invitation</h2>
+
+    <button id="shareBtn">
+
+        Share Invitation
+
+    </button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="animate-section">
+
+    <h4>We Can't Wait To Celebrate With You!</h4>
+
+    <p>With Love,</p>
+
+    <h2>Padillo Family</h2>
+
+    <h3>developed by: Kyla Mae</h3>
+
+</footer>
+<div id="sparkle-container"></div>
+
+
+<!-- ================= FOLLOW MOUSE BUTTERFLY ================= -->
+
+<div id="cursorButterfly">
+
+    <img src="images/butterfly.png" alt="Butterfly">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<!-- <script src="script.js"></script> -->

@@ -1,0 +1,2138 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+#loader
+.loader-content
+.loader-butterfly
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#fff8fc;
+    color:#555;
+    overflow-x:hidden;
+    line-height:1.6;
+
+}
+
+/* =========================================
+   MAGICAL BACKGROUND
+========================================= */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#ffd6ec 0%,transparent 30%),
+    radial-gradient(circle at top right,#ffe5f2 0%,transparent 30%),
+    radial-gradient(circle at bottom left,#f7d9ff 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#f2d9ff 0%,transparent 35%),
+    linear-gradient(180deg,#fff9fd,#fff0f8,#fff6fd);
+
+    z-index:-10;
+
+}
+
+/* =========================================
+   FLOATING BUTTERFLIES
+========================================= */
+
+.butterfly{
+
+    position:fixed;
+
+    z-index:-1;
+
+    opacity:.55;
+
+    animation:fly 18s linear infinite;
+
+    pointer-events:none;
+
+}
+
+.butterfly1{
+
+    left:-80px;
+    top:8%;
+
+    animation-duration:18s;
+}
+
+.butterfly2{
+
+    left:-120px;
+    top:40%;
+
+    animation-duration:23s;
+}
+
+.butterfly3{
+
+    left:-90px;
+    top:72%;
+
+    animation-duration:28s;
+}
+
+.butterfly4{
+
+    left:-70px;
+    top:20%;
+
+    animation-duration:20s;
+}
+
+.butterfly5{
+
+    left:-100px;
+    top:55%;
+
+    animation-duration:25s;
+}
+
+@keyframes fly{
+
+    0%{
+
+        transform:
+        translateX(-100px)
+        translateY(0)
+        rotate(0deg);
+
+    }
+
+    25%{
+
+        transform:
+        translateX(30vw)
+        translateY(-40px)
+        rotate(10deg);
+
+    }
+
+    50%{
+
+        transform:
+        translateX(60vw)
+        translateY(35px)
+        rotate(-10deg);
+
+    }
+
+    75%{
+
+        transform:
+        translateX(90vw)
+        translateY(-20px)
+        rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:
+        translateX(120vw)
+        translateY(10px)
+        rotate(0deg);
+
+    }
+
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+    padding:20px;
+
+}
+
+.overlay{
+
+    max-width:700px;
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.6);
+
+    padding:55px;
+
+    border-radius:30px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+    animation:fadeIn 1.5s;
+
+}
+
+.overlay h3{
+
+    font-family:'Great Vibes',cursive;
+
+    color:#ff72b5;
+
+    font-size:60px;
+
+}
+
+.overlay h1{
+
+    font-family:'Great Vibes',cursive;
+    
+    margin-top:10px;
+
+    color:#ff5fa2;
+
+    font-size:60px;
+
+    font-weight:700;
+
+}
+
+.overlay h2{
+
+    margin:15px 0;
+
+    color:#8b5cf6;
+
+    font-family:'Great Vibes';
+
+    font-size:100px;
+
+}
+
+.overlay p{
+
+    margin:25px 0;
+
+    font-size:30px;
+
+    color:#555;
+
+}
+
+/* =========================================
+BUTTON
+========================================= */
+
+.btn{
+
+    background:linear-gradient(
+    135deg,
+    #ff7eb9,
+    #ff9ed2,
+    #d7a7ff);
+
+    background-size:250%;
+
+    transition:.5s;
+
+}
+
+.btn:hover{
+
+    background-position:right;
+
+}
+
+/* =========================================
+SECTIONS
+========================================= */
+
+section{
+
+    padding:90px 10%;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    color:#d95ba5;
+
+    font-family:'Great Vibes';
+
+    font-size:55px;
+
+    margin-bottom:40px;
+
+}
+
+/* =========================================
+COUNTDOWN
+========================================= */
+
+.countdown{
+
+    text-align:center;
+
+}
+
+#timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.time-box{
+
+    width:150px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.time-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.time-box span{
+
+    display:block;
+
+    font-size:55px;
+
+    color:#ff69b4;
+
+    font-weight:bold;
+
+}
+
+.time-box p{
+
+    margin-top:10px;
+
+    color:#777;
+
+}
+
+
+/* =========================================
+   EVENT CARDS
+========================================= */
+
+.event-wrapper{
+    display:grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items:center;
+    gap:40px;
+    max-width:1200px;
+    margin:70px auto;
+}
+
+.event-card{
+
+    flex:1;
+
+    min-width:320px;
+
+    max-width:420px;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:35px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(255,105,180,.18);
+
+    transition:.4s;
+
+}
+
+.event-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 50px rgba(255,105,180,.30);
+
+}
+
+.event-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#ff9fd2,#d8a8ff);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 0 30px rgba(255,105,180,.35);
+
+}
+
+.event-card h3{
+
+    color:#ff5ca8;
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+}
+
+.event-card h4{
+
+    color:#8d63ff;
+
+    margin-bottom:18px;
+
+}
+
+.event-card p{
+
+    font-size:20px;
+
+    color:#666;
+
+    margin:10px 0;
+
+}
+
+.center-butterfly{
+
+    font-size:95px;
+
+    animation:butterflyFloat 2s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 18px rgba(255,105,180,.45));
+
+}
+
+/* =========================================
+   MILESTONE GALLERY
+========================================= */
+
+.gallery{
+    background:#fff7fc;
+}
+
+.milestone-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.month-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.month-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,105,180,.25);
+}
+
+.month-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.month-card h3{
+    padding:18px;
+    color:#ff69b4;
+}
+
+/* ==========================
+   POPUP
+========================== */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.modal-content{
+    background:white;
+    width:90%;
+    max-width:1000px;
+    max-height:90vh;
+    overflow-y:auto;
+    border-radius:25px;
+    padding:30px;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    right:25px;
+    top:20px;
+    font-size:40px;
+    cursor:pointer;
+    color:#ff69b4;
+}
+
+.gallery-content{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.gallery-content img{
+
+    width:100%;
+    height:260px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.gallery-content img:hover{
+
+    transform:scale(1.06);
+
+}
+
+.gallery-content video{
+
+    width:100%;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+/* =========================================
+MUSIC
+========================================= */
+
+.music,
+.location,
+.share{
+    text-align:center;
+    padding:90px 10%;
+}
+
+.music p,
+.location p,
+.share p{
+    margin-bottom:20px;
+    color:#666;
+}
+
+.music button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===============================
+   LOCATION
+================================ */
+
+.location iframe{
+    width:100%;
+    max-width:900px;
+    height:450px;
+    border:none;
+    border-radius:20px;
+    margin-top:25px;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.location .btn{
+    margin-top:25px;
+}
+
+/* =========================================
+SHARE
+========================================= */
+
+.share{
+
+    text-align:center;
+
+}
+
+.share button{
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff69b4;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.share button:hover{
+
+    background:#d95ba5;
+
+}
+
+/* =========================================
+FOOTER
+========================================= */
+
+footer{
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffb6d9,
+    #ffcbe8,
+    #e8c8ff);
+    text-align: center;
+
+}
+
+footer h2{
+    
+    font-family:'Great Vibes';
+    
+    font-size:50px;
+
+}
+
+footer h3{
+
+    margin-bottom:10px;
+
+    text-align: left;
+
+}
+
+footer h4{
+    
+    font: size 15px;
+
+    text-align: center;
+}
+
+/* =========================================
+ANIMATIONS
+========================================= */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =========================================
+RESPONSIVE
+========================================= */
+
+@media(max-width:768px){
+
+    .overlay{
+
+        padding:35px 25px;
+
+    }
+
+    .overlay h1{
+
+        font-size:42px;
+
+    }
+
+    .overlay h2{
+
+        font-size:38px;
+
+    }
+
+    section{
+
+        padding:70px 20px;
+
+    }
+
+    .time-box{
+
+        width:130px;
+
+    }
+
+    .slide{
+    height:300px;
+    }
+
+    .slideshow{
+    height:300px;
+
+    }
+
+    .milestone-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .timeline::before{
+
+    left:20px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        left:0 !important;
+
+        padding-left:60px;
+
+        padding-right:10px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+        .milestone-grid{
+
+            grid-template-columns:1fr;
+
+        }
+
+}
+
+.overlay{
+
+    position:relative;
+
+}
+
+.overlay::after{
+
+    content:"✨ ✨ ✨";
+
+    position:absolute;
+
+    top:-20px;
+
+    right:15px;
+
+    font-size:22px;
+
+    animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===============================
+   ICONS
+================================ */
+
+.icon{
+    width:80px;
+    margin-bottom:20px;
+    transition:transform .3s ease;
+}
+
+.icon:hover{
+    transform:scale(1.1) rotate(5deg);
+}
+
+.small-icon{
+
+    width:25px;
+    vertical-align:middle;
+    margin-right:10px;
+
+}
+
+/* =========================================
+   POPUP GALLERY
+========================================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(10px);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    animation:fadeIn .4s;
+}
+
+.modal-content{
+
+    width:90%;
+    max-width:1000px;
+    max-height:90vh;
+
+    overflow:auto;
+
+    background:rgba(255,255,255,.92);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+
+}
+
+.modal-content h2{
+
+    text-align:center;
+    color:#ff69b4;
+    margin-bottom:30px;
+
+    font-family:'Great Vibes',cursive;
+    font-size:50px;
+
+}
+
+.close{
+
+    float:right;
+
+    font-size:45px;
+
+    color:#ff69b4;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.close:hover{
+
+    transform:rotate(90deg);
+
+    color:#d84d9c;
+
+}
+
+.modal-content{
+
+    animation:popup .4s ease;
+
+}
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px) scale(.9);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+/* =========================================
+   LIGHTBOX
+========================================= */
+
+.lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.95);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:10000;
+
+}
+
+.lightbox img{
+
+    max-width:90%;
+
+    max-height:85vh;
+
+    border-radius:20px;
+
+    animation:zoom .35s;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+.lightbox-close{
+
+    position:absolute;
+
+    top:25px;
+
+    right:35px;
+
+    color:white;
+
+    font-size:55px;
+
+    cursor:pointer;
+
+}
+
+.prev,
+.next{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:white;
+
+    font-size:60px;
+
+    cursor:pointer;
+
+    padding:15px;
+
+    user-select:none;
+
+}
+
+.prev{
+
+    left:30px;
+
+}
+
+.next{
+
+    right:30px;
+
+}
+
+.prev:hover,
+.next:hover,
+.lightbox-close:hover{
+
+    color:#ff8fcf;
+
+}
+
+/* =========================================
+   FLOATING BUTTERFLIES
+========================================= */
+
+.butterfly-container{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+.butterfly{
+
+    position:absolute;
+
+    width:45px;
+
+    height:45px;
+
+    opacity:.75;
+
+    animation:fly linear infinite;
+
+}
+
+.butterfly::before,
+.butterfly::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+
+    height:30px;
+
+    background:linear-gradient(135deg,#ff9fd4,#d8a8ff);
+
+    border-radius:50% 50% 0 50%;
+
+}
+
+.butterfly::before{
+
+    left:0;
+
+    transform:rotate(-25deg);
+
+}
+
+.butterfly::after{
+
+    right:0;
+
+    transform:scaleX(-1) rotate(-25deg);
+
+}
+
+.butterfly1{
+
+    left:5%;
+
+    animation-duration:22s;
+
+    animation-delay:0s;
+
+}
+
+.butterfly2{
+
+    left:18%;
+
+    animation-duration:28s;
+
+    animation-delay:4s;
+
+}
+
+.butterfly3{
+
+    left:32%;
+
+    animation-duration:20s;
+
+    animation-delay:2s;
+
+}
+
+.butterfly4{
+
+    left:47%;
+
+    animation-duration:24s;
+
+    animation-delay:6s;
+
+}
+
+.butterfly5{
+
+    left:60%;
+
+    animation-duration:18s;
+
+    animation-delay:1s;
+
+}
+
+.butterfly6{
+
+    left:74%;
+
+    animation-duration:26s;
+
+    animation-delay:8s;
+
+}
+
+.butterfly7{
+
+    left:86%;
+
+    animation-duration:21s;
+
+    animation-delay:3s;
+
+}
+
+.butterfly8{
+
+    left:94%;
+
+    animation-duration:30s;
+
+    animation-delay:5s;
+
+}
+
+@keyframes fly{
+
+    0%{
+
+        transform:translateY(110vh) translateX(0) rotate(0deg);
+
+    }
+
+    25%{
+
+        transform:translateY(70vh) translateX(-35px) rotate(10deg);
+
+    }
+
+    50%{
+
+        transform:translateY(35vh) translateX(30px) rotate(-8deg);
+
+    }
+
+    75%{
+
+        transform:translateY(10vh) translateX(-20px) rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:translateY(-120px) translateX(15px) rotate(0deg);
+
+    }
+
+}
+
+.butterfly::before{
+
+    animation:leftWing .4s ease-in-out infinite alternate;
+
+}
+
+.butterfly::after{
+
+    animation:rightWing .4s ease-in-out infinite alternate;
+
+}
+
+@keyframes leftWing{
+
+    from{
+
+        transform:rotate(-35deg);
+
+    }
+
+    to{
+
+        transform:rotate(-10deg);
+
+    }
+
+}
+
+@keyframes rightWing{
+
+    from{
+
+        transform:scaleX(-1) rotate(-35deg);
+
+    }
+
+    to{
+
+        transform:scaleX(-1) rotate(-10deg);
+
+    }
+
+}
+
+/* =========================================
+   SPARKLES
+========================================= */
+
+.sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+.sparkles span{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:0 0 12px white;
+
+    animation:twinkle 4s infinite;
+
+}
+
+.sparkles span:nth-child(1){top:10%;left:15%;}
+.sparkles span:nth-child(2){top:30%;left:75%;}
+.sparkles span:nth-child(3){top:60%;left:25%;}
+.sparkles span:nth-child(4){top:45%;left:90%;}
+.sparkles span:nth-child(5){top:80%;left:55%;}
+.sparkles span:nth-child(6){top:18%;left:48%;}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+        transform:scale(.5);
+
+    }
+
+    50%{
+
+        opacity:1;
+        transform:scale(1.5);
+
+    }
+
+}
+
+/* =========================================
+   FLOATING FLOWERS
+========================================= */
+
+.flowers{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+
+.flower{
+
+    position:absolute;
+
+    font-size:40px;
+
+    opacity:.35;
+
+    animation:flowerFloat linear infinite;
+
+}
+
+.flower1{
+
+    left:5%;
+
+    animation-duration:20s;
+
+}
+
+.flower2{
+
+    left:22%;
+
+    animation-duration:25s;
+
+    animation-delay:4s;
+
+}
+
+.flower3{
+
+    left:40%;
+
+    animation-duration:18s;
+
+}
+
+.flower4{
+
+    left:60%;
+
+    animation-duration:23s;
+
+    animation-delay:2s;
+
+}
+
+.flower5{
+
+    left:78%;
+
+    animation-duration:21s;
+
+}
+
+.flower6{
+
+    left:92%;
+
+    animation-duration:27s;
+
+}
+
+@keyframes flowerFloat{
+
+    from{
+
+        transform:translateY(110vh) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(-120px) rotate(360deg);
+
+    }
+
+}
+
+/* =========================================
+   GLOWING CIRCLES
+========================================= */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+
+        radial-gradient(circle at 20% 20%,rgba(255,182,193,.25),transparent 18%),
+
+        radial-gradient(circle at 80% 30%,rgba(216,168,255,.25),transparent 18%),
+
+        radial-gradient(circle at 60% 80%,rgba(255,220,240,.30),transparent 18%),
+
+        radial-gradient(circle at 10% 70%,rgba(255,210,240,.22),transparent 18%);
+
+    z-index:-3;
+
+}
+
+/* =========================================
+   FALLING PETALS
+========================================= */
+
+.petals{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+}
+
+.petals span{
+
+    position:absolute;
+
+    top:-50px;
+
+    font-size:28px;
+
+    animation:petalFall linear infinite;
+
+}
+
+.petals span:nth-child(1){left:5%;animation-duration:15s;}
+.petals span:nth-child(2){left:20%;animation-duration:19s;}
+.petals span:nth-child(3){left:35%;animation-duration:17s;}
+.petals span:nth-child(4){left:50%;animation-duration:21s;}
+.petals span:nth-child(5){left:65%;animation-duration:16s;}
+.petals span:nth-child(6){left:78%;animation-duration:20s;}
+.petals span:nth-child(7){left:88%;animation-duration:18s;}
+.petals span:nth-child(8){left:96%;animation-duration:23s;}
+
+@keyframes petalFall{
+
+    from{
+
+        transform:translateY(-100px) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(540deg);
+
+    }
+
+}
+
+/* =========================================
+   LOADING SCREEN
+========================================= */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:linear-gradient(135deg,#ffe4f4,#f8edff);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+    transition:opacity .8s;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-content h2{
+
+    font-family:'Great Vibes',cursive;
+
+    color:#ff69b4;
+
+    font-size:60px;
+
+}
+
+.loader-content p{
+
+    margin-top:15px;
+
+    color:#888;
+
+}
+
+.loader-butterfly{
+
+    font-size:70px;
+
+    animation:flutter 1s infinite alternate;
+
+}
+
+@keyframes flutter{
+
+    from{
+
+        transform:translateY(0) rotate(-10deg);
+
+    }
+
+    to{
+
+        transform:translateY(-15px) rotate(10deg);
+
+    }
+
+}
+
+/* =========================================
+   SCROLL ANIMATION
+========================================= */
+
+.animate-section{
+    opacity:0;
+    transform:translateY(70px);
+    transition:all 1s ease;
+}
+
+.animate-section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.hero{
+
+    animation:heroFade 1.5s ease;
+
+}
+
+@keyframes heroFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===============================
+   FLOATING BUTTERFLIES
+================================ */
+
+.butterflies{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.butterfly{
+    position:absolute;
+    font-size:35px;
+    opacity:.5;
+    animation:fly linear infinite;
+}
+
+/* Different butterfly positions */
+
+.butterfly:nth-child(1){
+    left:5%;
+    animation-duration:18s;
+    animation-delay:0s;
+}
+
+.butterfly:nth-child(2){
+    left:15%;
+    font-size:28px;
+    animation-duration:22s;
+    animation-delay:3s;
+}
+
+.butterfly:nth-child(3){
+    left:30%;
+    animation-duration:20s;
+    animation-delay:5s;
+}
+
+.butterfly:nth-child(4){
+    left:45%;
+    font-size:32px;
+    animation-duration:17s;
+    animation-delay:2s;
+}
+
+.butterfly:nth-child(5){
+    left:60%;
+    animation-duration:24s;
+    animation-delay:6s;
+}
+
+.butterfly:nth-child(6){
+    left:75%;
+    font-size:30px;
+    animation-duration:19s;
+    animation-delay:1s;
+}
+
+.butterfly:nth-child(7){
+    left:88%;
+    animation-duration:23s;
+    animation-delay:4s;
+}
+
+.butterfly:nth-child(8){
+    left:95%;
+    font-size:27px;
+    animation-duration:21s;
+    animation-delay:8s;
+}
+
+@keyframes fly{
+
+    0%{
+        transform:
+            translateY(110vh)
+            rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:.6;
+    }
+
+    50%{
+        transform:
+            translateY(40vh)
+            translateX(30px)
+            rotate(15deg);
+    }
+
+    100%{
+        transform:
+            translateY(-150px)
+            translateX(-40px)
+            rotate(-15deg);
+        opacity:0;
+    }
+
+}
+
+/* =========================================
+   PREMIUM EVENT SECTION
+========================================= */
+
+.event-section{
+
+    padding:120px 8%;
+
+    text-align:center;
+
+    background:
+    linear-gradient(to bottom,#fff7fc,#fff);
+
+}
+
+.section-title{
+
+    font-size:65px;
+
+    color:#ff69b4;
+
+    font-family:'Great Vibes';
+
+}
+
+.section-subtitle{
+
+    margin:20px auto 80px;
+
+    max-width:700px;
+
+    color:#777;
+
+    font-size:19px;
+
+}
+
+.event-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:70px;
+
+    flex-wrap:wrap;
+
+}
+
+.event-card{
+
+    width:360px;
+
+    padding:45px;
+
+    background:rgba(255,255,255,.55);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:35px;
+
+    border:2px solid rgba(255,255,255,.5);
+
+    box-shadow:
+
+    0 15px 50px rgba(255,105,180,.15);
+
+    transition:.45s;
+
+    position:relative;
+
+}
+
+.event-card:hover{
+
+    transform:
+
+    translateY(-15px)
+
+    scale(1.04);
+
+    box-shadow:
+
+    0 30px 70px rgba(255,105,180,.25);
+
+}
+
+.event-icon{
+
+    width:100px;
+
+    height:100px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:42px;
+
+    color:white;
+
+    background:
+
+    linear-gradient(135deg,#ff8ec7,#d291ff);
+
+    box-shadow:
+
+    0 10px 35px rgba(255,105,180,.35);
+
+    margin-bottom:25px;
+
+}
+
+.event-card h3{
+
+    color:#ff5fa2;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.event-card h4{
+
+    color:#8b5cf6;
+
+    margin-bottom:18px;
+
+}
+
+.event-card p{
+
+    font-size:18px;
+
+    color:#666;
+
+}
+
+.center-animation{
+
+    position:relative;
+
+    width:180px;
+
+    height:180px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.glow-circle{
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(circle,
+
+    rgba(255,192,203,.5),
+
+    transparent);
+
+    animation:pulse 2.5s infinite;
+
+}
+
+.big-butterfly{
+
+    font-size:80px;
+
+    animation:flutter 2.5s ease-in-out infinite;
+
+    z-index:2;
+
+}
+
+.spark{
+
+    position:absolute;
+
+    width:10px;
+
+    height:10px;
+
+    background:#fff;
+
+    border-radius:50%;
+
+    animation:sparkle 2s infinite;
+
+}
+
+.spark1{
+
+    top:20px;
+
+    left:40px;
+
+}
+
+.spark2{
+
+    bottom:30px;
+
+    right:30px;
+
+}
+
+.spark3{
+
+    top:60px;
+
+    right:20px;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:.5;
+
+    }
+
+    100%{
+
+        transform:scale(1.4);
+
+        opacity:0;
+
+    }
+
+}
+
+@keyframes flutter{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        rotate(-8deg);
+
+    }
+
+    50%{
+
+        transform:
+
+        translateY(-20px)
+
+        rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:
+
+        translateY(0)
+
+        rotate(-8deg);
+
+    }
+
+}
+
+@keyframes sparkle{
+
+    0%{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+    50%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+}
+
+/*MOBILE*/
+
+@media(max-width:900px){
+
+.event-wrapper{
+
+    flex-direction:column;
+
+    gap:35px;
+
+}
+
+.center-butterfly{
+
+    transform:rotate(90deg);
+
+    font-size:70px;
+
+}
+}
+/* =========================================
+   CURSOR SPARKLES
+========================================= */
+
+#sparkle-container{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:999;
+
+}
+
+.sparkle{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    box-shadow:
+    0 0 10px #ff69b4,
+    0 0 20px #ffb6d9;
+
+    animation:sparkFade .8s linear forwards;
+
+}
+
+@keyframes sparkFade{
+
+    from{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+    to{
+
+        opacity:0;
+        transform:
+        translateY(-20px)
+        scale(0);
+
+    }
+
+}
+
